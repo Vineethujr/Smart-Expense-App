@@ -1,0 +1,17 @@
+{
+  "name": "Smart Expense Tracker",
+  "short_name": "SmartExpense",
+  "description": "Track expenses, budgets, recurring rules, and multi-currency cashflow offline or online.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

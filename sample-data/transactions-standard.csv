@@ -1,0 +1,9 @@
+date,description,amount,type,currency
+2026-12-01,Swiggy Lunch Order,340,EXPENSE,INR
+2026-12-01,Uber Airport Ride,620,EXPENSE,INR
+2026-12-02,Amazon USB-C Hub,1899,EXPENSE,INR
+2026-12-02,Netflix Monthly Plan,649,EXPENSE,INR
+2026-12-03,Starbucks Coffee,285,EXPENSE,INR
+2026-12-03,Cloud Hosting Invoice,12,EXPENSE,USD
+2026-12-04,Freelance Design Payout,12500,INCOME,INR
+2026-12-04,Electricity Bill Autopay,1420,EXPENSE,INR
